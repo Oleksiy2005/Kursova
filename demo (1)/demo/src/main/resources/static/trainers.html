@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Atletik - Тренери</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atletik - CRM</title>
+
+    <!-- Підключення Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- НАШ НОВИЙ КАСТОМНИЙ ДИЗАЙН (з версією для скидання кешу) -->
+    <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">🏋️‍♂️ ATLETIK</a>
+        <div class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="clients.html">Клієнти</a></li>
+                <li class="nav-item"><a class="nav-link active" href="trainers.html">Тренери</a></li>
+                <li class="nav-item"><a class="nav-link" href="inventory.html">Інвентар</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Бар</a></li>
+                <li class="nav-item"><a class="nav-link" href="orders.html">Звіти</a></li>
+                <li class="nav-item"><a class="nav-link text-warning fw-bold" id="daily-income">💰 Дохід: 0 грн</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="container">
+    <div class="row mb-3">
+        <div class="col-md-8"><h2>Тренерський склад</h2></div>
+        <div class="col-md-4 text-end"><a href="trainer-add.html" class="btn btn-primary">+ Додати тренера</a></div>
+    </div>
+    <div class="card shadow-sm"><div class="card-body p-0">
+        <table class="table table-hover align-middle text-center mb-0">
+            <thead class="table-light"><tr><th>ID</th><th>ПІБ</th><th>Спеціалізація</th><th>Рейтинг</th><th>Дії</th></tr></thead>            <tbody id="trainers-table-body"></tbody>
+        </table>
+    </div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

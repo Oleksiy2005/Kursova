@@ -1,0 +1,102 @@
+/* Базові налаштування фону та шрифту */
+body {
+    background-color: #f4f7f6 !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Красива темна шапка з легким градієнтом та тінню */
+.navbar {
+    background: linear-gradient(90deg, #1e2125 0%, #000000 100%) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Акцентний логотип */
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #f5a623 !important; /* Спортивний помаранчевий/золотий колір */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Картки (контейнери для таблиць і форм) */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Ефект "підняття" картки при наведенні мишки */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+/* Сучасні таблиці */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8fafc;
+    color: #4a5568;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e2e8f0;
+    padding: 15px 10px;
+}
+
+.table tbody td {
+    padding: 15px 10px;
+    vertical-align: middle;
+}
+
+/* Плавна підсвітка рядка таблиці при наведенні */
+.table-hover tbody tr:hover {
+    background-color: #e2f0fb !important;
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Кнопки */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    padding: 8px 16px;
+}
+
+.btn:hover {
+    transform: translateY(-2px); /* Кнопка трохи піднімається */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Беджі (статуси, дні) */
+.badge {
+    padding: 0.55em 0.8em;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Модальні вікна (закруглення) */
+.modal-content {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Поля вводу (інпути) */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px 15px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #f5a623;
+    box-shadow: 0 0 0 0.25rem rgba(245, 166, 35, 0.25);
+}
